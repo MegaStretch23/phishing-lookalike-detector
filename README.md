@@ -60,4 +60,4 @@ On the demo set: 10 lookalikes caught (183 to 434 logo keypoint inliers, best wr
 
 ## Want the packaged kit?
 
-The paid source kit adds a buyer-oriented package of the same pipeline: **[Phishing Lookalike Detector source kit on Gumroad, $29](https://vedovino.gumroad.com/l/phishing-lookalike-detector)**. The code in this repo is free; the kit is for people who would rather buy it assembled.
+The paid source kit adds a buyer-oriented package of the same pipeline: **[Phishing Lookalike Detector source kit on Gumroad, $29](https://vedovino.gumroad.com/l/phishing-lookalike-detector?utm_source=github&utm_medium=readme&utm_campaign=phishing-lookalike-detector)**. The code in this repo is free; the kit is for people who would rather buy it assembled.
